@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0"
+            style="-fx-background-color:#ecf0f1;"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.furnizarecontroller">
+
+    <VBox spacing="20" alignment="TOP_CENTER"
+          AnchorPane.topAnchor="30" AnchorPane.leftAnchor="30" AnchorPane.rightAnchor="30">
+
+        <Label text="Gestiune Furnizare" textFill="#2c3e50">
+            <font><Font name="System Bold" size="28"/></font>
+        </Label>
+
+        <TableView fx:id="tabelFurnizare" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colProducator" text="Producător"/>
+                <TableColumn fx:id="colProdus" text="Produs"/>
+                <TableColumn fx:id="colPret" text="Preț"/>
+                <TableColumn fx:id="colData" text="Data livrare"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+
+        <HBox spacing="15" alignment="CENTER">
+            <ComboBox fx:id="comboProducator" prefWidth="200" promptText="Selectează producător"/>
+            <ComboBox fx:id="comboProdus" prefWidth="200" promptText="Selectează produs"/>
+            <DatePicker fx:id="datePicker" prefWidth="180" promptText="Selectează data"/>
+            <TextField fx:id="txtPret" prefWidth="100" promptText="Preț"/>
+        </HBox>
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="Adaugă" onAction="#adaugaFurnizare"
+                    style="-fx-background-color:#27ae60; -fx-text-fill:white;" prefWidth="120"/>
+            <Button text="Modifică" onAction="#modificaFurnizare"
+                    style="-fx-background-color:#f1c40f; -fx-text-fill:white;" prefWidth="120"/>
+            <Button fx:id="btnSterge" text="Șterge" onAction="#stergeFurnizare"
+                    style="-fx-background-color:#c0392b; -fx-text-fill:white;" prefWidth="120"/>
+        </HBox>
+
+    </VBox>
+
+    <Button text="Înapoi" onAction="#inapoiLaMeniu"
+            prefWidth="160" prefHeight="45"
+            AnchorPane.bottomAnchor="20" AnchorPane.rightAnchor="50"
+            style="-fx-background-color:#3498db; -fx-text-fill:white; -fx-font-size:18px; -fx-background-radius:10;"/>
+
+</AnchorPane>

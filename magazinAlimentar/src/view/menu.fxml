@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane
+    xmlns="http://javafx.com/javafx/17"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="controller.menucontroller"
+    stylesheets="@style.css"
+    prefHeight="600.0" 
+    prefWidth="900.0">
+
+    <!-- ░░ BARA LATERALA ░░ -->
+    <left>
+        <VBox spacing="18" alignment="TOP_CENTER" styleClass="sidebar">
+
+            <Label text="MAGAZIN"
+                   styleClass="app-title"/>
+
+            <Button text="Gestiune Clienți"     onAction="#mergiLaClienti"     styleClass="nav-btn"/>
+            <Button text="Produse Alimentare"   onAction="#mergiLaProduse"    styleClass="nav-btn"/>
+            <Button text="Achiziții"            onAction="#mergiLaAchizitii"  styleClass="nav-btn"/>
+            <Button text="Furnizare"            onAction="#mergiLaFurnizare"  styleClass="nav-btn"/>
+            <Button text="Producători"          onAction="#openProducatori"   styleClass="nav-btn"/>
+
+            <Pane VBox.vgrow="ALWAYS"/>
+
+            <Button text="Deconectare" onAction="#deconectare" styleClass="logout-btn"/>
+
+        </VBox>
+    </left>
+
+    <!-- ░░ ZONA PRINCIPALA ░░ -->
+    <center>
+        <StackPane alignment="CENTER">
+            <Label text="Bun venit în sistemul de gestiune!" styleClass="main-title"/>
+        </StackPane>
+    </center>
+
+</BorderPane>

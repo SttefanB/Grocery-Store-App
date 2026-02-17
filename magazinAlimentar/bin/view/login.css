@@ -1,0 +1,84 @@
+/* BACKGROUND */
+.background {
+    -fx-background-image: url("/images/background.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-background-color: #e8eef5;
+}
+
+/* CARD */
+.login-card {
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-padding: 40 60;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.30), 30, 0.3, 0, 8);
+    -fx-max-width: 450;
+    -fx-min-height: 420;
+}
+
+/* TITLU */
+.login-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+/* INPUT */
+.input-field {
+    -fx-background-radius: 8;
+    -fx-padding: 8 14;
+    -fx-pref-width: 260;
+    -fx-border-radius: 8;
+    -fx-border-color: #b2bec3;
+}
+.input-field:focused {
+    -fx-border-color: #0984e3;
+    -fx-effect: dropshadow(gaussian, rgba(9,132,227,0.4), 10,0.3,0,0);
+}
+
+/* ICON */
+.icon {
+    -fx-font-size: 18px;
+}
+
+/* BUTOANE */
+.login-btn {
+    -fx-background-color: linear-gradient(to right, #3498db, #2980b9);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 40;
+    -fx-cursor: hand;
+}
+.login-btn:hover {
+    -fx-background-color: linear-gradient(to right, #1f6fb3, #1f5f8f);
+    -fx-translate-y: -2;
+}
+
+/* Ochi parola */
+.eye-btn {
+    -fx-background-color: transparent;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+/* Mesaje */
+.error-text {
+    -fx-text-fill: #e74c3c;
+    -fx-font-size: 14px;
+}
+
+/* Dark mode */
+.dark {
+    -fx-background-color: #1e1e1e;
+}
+.dark .login-card {
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-text-fill: white;
+}
+.dark .input-field {
+    -fx-background-color: #333;
+    -fx-text-fill: white;
+    -fx-border-color: #777;
+}

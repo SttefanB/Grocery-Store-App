@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="rootPane"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.logincontroller"
+            stylesheets="@login.css"
+            styleClass="background">
+
+    <VBox alignment="CENTER" spacing="20"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+        <!-- CARD CENTRAL -->
+        <VBox alignment="CENTER" spacing="20" styleClass="login-card">
+
+            <Label text="Magazin Alimentar" styleClass="login-title"/>
+
+            <VBox alignment="CENTER" spacing="15">
+
+                <!-- EMAIL -->
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="📧" styleClass="icon"/>
+                    <TextField fx:id="emailField" promptText="Email"
+                               styleClass="input-field"/>
+                </HBox>
+
+                <!-- PAROLA -->
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="🔒" styleClass="icon"/>
+                    <PasswordField fx:id="parolaField" promptText="Parola"
+                                   styleClass="input-field"/>
+                </HBox>
+
+                <!-- Buton Login -->
+                <Button fx:id="loginButton" text="Autentificare"
+                        onAction="#handleLogin"
+                        styleClass="login-btn"/>
+                        
+				<Label text="Creează cont nou"
+       				onMouseClicked="#deschideSignup"
+       				style="-fx-text-fill: #2980b9; -fx-underline: true; -fx-cursor: hand;"
+       				onMouseEntered="#hoverIn"
+       				onMouseExited="#hoverOut"/>
+
+                <!-- Mesaj eroare -->
+                <Label fx:id="mesajLabel" styleClass="error-text"/>
+
+            </VBox>
+
+        </VBox>
+    </VBox>
+</AnchorPane>
